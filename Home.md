@@ -1,4 +1,5 @@
 Welcome to the Josephus-problem wiki!
+
 Josephus problem explanation:
 
 https://en.wikipedia.org/wiki/Josephus_problem
