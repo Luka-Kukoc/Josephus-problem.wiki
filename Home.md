@@ -1,6 +1,7 @@
 Welcome to the Josephus-problem wiki!
 Josephus problem explanation:
 https://en.wikipedia.org/wiki/Josephus_problem
+
 https://www.youtube.com/watch?v=uCsD3ZGzMgE&ab_channel=Numberphile
 
 I watched a video on Josephus problem and decided to try and solve it. When I managed to figure out the solution I wanted to try it out in python using this formula (the step in this case is 2, so every second person gets killed) :
